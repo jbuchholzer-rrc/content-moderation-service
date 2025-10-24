@@ -20,7 +20,7 @@ app.use("/api/v1/moderation", moderationRoutes);
 /**
  * Default error handler for unmatched routes
  */
-app.use((req: Request, res: Response): void => {
+app.use((_req: Request, res: Response): void => {
     res.status(404).json({ message: "Endpoint not found" });
 });
 
